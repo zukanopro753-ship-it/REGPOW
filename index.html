@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NAGUKU NỨNG CAC 👙</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1 class="blinker">NAGUKU NỨNG CAC 👙</h1>
+    <div class="login-box">
+      <input
+        id="key-input"
+        type="text"
+        placeholder="Nhập key NARU-xxxx"
+        autocomplete="off"
+      />
+      <button id="btn-validate">XÁC NHẬN</button>
+    </div>
+    <p>Admin: ROSE 12C10👙</p>
+  </div>
+
+  <div id="menu-screen" class="screen hidden">
+    <h2>MENU</h2>
+    <div class="info-panel">
+      <p id="key-status">Key: —</p>
+      <p id="key-expire">Hạn dùng: —</p>
+      <p>UID thiết bị: <span id="device-uid"></span></p>
+      <p>Trình duyệt: <span id="device-browser"></span></p>
+      <p>Ngôn ngữ: <span id="lang-panel"></span></p>
+    </div>
+
+    <div class="functions">
+      <label><input type="checkbox" data-func="aimbot" /> AIMBOT</label>
+      <label><input type="checkbox" data-func="nhay" /> NHẠY</label>
+      <label><input type="checkbox" data-func="aimhead" /> AIMHEAD</label>
+      <label><input type="checkbox" data-func="sensi" /> SENSI & NORECOI</label>
+      <label><input type="checkbox" data-func="pixxlo" /> PIXX LỐ</label>
+      <label><input type="checkbox" data-func="pixxrung" /> PIXX RUNG</label>
+      <label><input type="checkbox" data-func="keodam" /> KÉO ĐẦM</label>
+    </div>
+
+    <button id="open-ff">MỞ ỨNG DỤNG FREE FIRE</button>
+    <button id="btn-logout">ĐĂNG XUẤT</button>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <script src="script.js"></script>
+  <script src="openFreeFire.js"></script>
+</body>
+</html>
